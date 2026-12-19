@@ -230,11 +230,15 @@ h4 {
     overflow: hidden;
 }
 
-.project-card > img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
+.project-image-link {
+    display: block;
     background: #0c0b10;
+}
+
+.project-image-link img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .project-content {
