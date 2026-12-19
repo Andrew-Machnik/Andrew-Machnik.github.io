@@ -220,7 +220,8 @@ h4 {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+    max-width: 920px;
     gap: 1.5rem;
     margin-top: 2rem;
 }
@@ -232,7 +233,7 @@ h4 {
 .project-card > img {
     width: 100%;
     aspect-ratio: 16 / 9;
-    object-fit: cover;
+    object-fit: contain;
     background: #0c0b10;
 }
 

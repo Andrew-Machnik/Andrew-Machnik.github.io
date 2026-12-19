@@ -34,7 +34,7 @@
                     </p>
                     <div class="button-row">
                         <a class="button primary" href="#projects">View My Projects</a>
-                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                        <a class="button secondary" href="assets/andrew-machnik-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
                     </div>
                 </div>
 
@@ -74,62 +74,42 @@
                 <p class="section-label">Featured Work</p>
                 <h2>Projects</h2>
                 <p class="section-intro">
-                    Replace the sample information below with your own work. Add screenshots, explain what each project does, and describe your development process.
+                    My current course project brings together simulation, resource management, and strategic decision-making in a C++ console application.
                 </p>
 
                 <div class="project-grid">
                     <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project One">
+                        <img src="images/age-of-civilization-gameplay.png" alt="Age of Civilization gameplay showing the world map, civilization statistics, and turn-based menu">
                         <div class="project-content">
-                            <p class="project-type">C++ Console Application</p>
-                            <h3>Project One Title</h3>
+                            <p class="project-type">C++ Strategy Simulation</p>
+                            <h3>Age of Civilization</h3>
                             <p>
-                                Write a brief overview of the project. Explain the purpose of the program and what the user can do with it.
+                                Age of Civilization is a turn-based strategy simulation in which the player guides a civilization competing against an autonomous opponent. Both civilizations develop resources, expand territory, construct buildings, and grow their populations. The player can advance turns, request construction projects, recruit military units, and launch attacks while balancing the needs of their civilization. The goal is to survive and outlast the opposing civilization.
                             </p>
 
                             <h4>Key Features</h4>
                             <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe your input validation or menu system.</li>
+                                <li>Randomly generated tile-based worlds with multiple map sizes and environmental events.</li>
+                                <li>Autonomous construction, resource production, food consumption, population growth, and starvation.</li>
+                                <li>Player intervention through construction requests, military recruitment, and attacks.</li>
+                                <li>Enemy AI, randomized dice-based combat, territorial conquest, and victory, defeat, or draw outcomes.</li>
                             </ul>
+
+                            <h4>Tools and Technologies</h4>
+                            <p>C++, Visual Studio, Git, GitHub, object-oriented programming, and Obsidian for development notes.</p>
+
+                            <h4>Development Challenge</h4>
+                            <p>
+                                One challenge was balancing autonomous construction. The AI could prioritize storage buildings too aggressively, leaving fewer resources available for food production and housing. I reviewed the construction logic, separated the repeated building-start logic into a reusable function, and introduced population-based building targets and emergency food priorities. I also limited automatic warehouse construction so that storage would not dominate development decisions.
+                            </p>
 
                             <h4>What I Learned</h4>
                             <p>
-                                Explain one challenge you faced, how you solved it, and what you learned from the process.
+                                This project helped me understand how separate classes can work together to form a larger application. Refactoring resource management, construction, population, and military systems taught me how to organize related responsibilities and make changes without unnecessarily rewriting the rest of the program. Testing individual features as well as full gameplay also strengthened my debugging and problem-solving skills.
                             </p>
 
                             <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project Two">
-                        <div class="project-content">
-                            <p class="project-type">Additional Project</p>
-                            <h3>Project Two Title</h3>
-                            <p>
-                                Duplicate this card when you are ready to add more work. Replace all placeholder text, links, and images before submitting.
-                            </p>
-
-                            <h4>Key Features</h4>
-                            <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe a technical improvement.</li>
-                            </ul>
-
-                            <h4>What I Learned</h4>
-                            <p>
-                                Explain how this project demonstrates your growth as a developer.
-                            </p>
-
-                            <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
+                                <a class="text-link" href="https://github.com/Andrew-Machnik/COS1_MachnikAndrew" target="_blank" rel="noopener">View Repository</a>
                             </div>
                         </div>
                     </article>
@@ -142,13 +122,13 @@
                 <p class="section-label">Contact</p>
                 <h2>Let’s Connect</h2>
                 <p>
-                    Replace the links below with your professional profiles. Do not publish your home address, student ID, personal phone number, or other private information.
+                    I welcome opportunities to learn, collaborate, and grow as a game developer. You can reach me at <a href="mailto:ajmachnik@student.fullsail.edu">ajmachnik@student.fullsail.edu</a>.
                 </p>
 
                 <div class="contact-links">
-                    <a class="button primary" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
-                    <a class="button secondary" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="button secondary" href="mailto:student@example.com">Professional Email</a>
+                    <a class="button primary" href="https://github.com/Andrew-Machnik" target="_blank" rel="noopener">GitHub</a>
+                    <a class="button secondary" href="assets/andrew-machnik-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                    <a class="button secondary" href="mailto:ajmachnik@student.fullsail.edu">Professional Email</a>
                 </div>
             </div>
         </section>
